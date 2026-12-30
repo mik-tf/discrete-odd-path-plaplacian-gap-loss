@@ -1,0 +1,31 @@
+{
+  "title": "Odd-Path Subquadratic Fundamental Gap Loss for the Discrete Neumann p-Laplacian (1 < p < 2)",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-odd-path-plaplacian-gap-loss",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the linear discrete Laplacian (p = 2) on a path graph with a discrete-convex potential, Jarret and Jordan proved that the fundamental gap never falls below the free gap 2(1 - cos(pi/N)). We prove that for every exponent 1 &lt; p &lt; 2 and every odd path graph on 2m + 1 vertices (m &gt;= 1), this convex gap comparison fails. Under the discrete-convex linear tilt potential V_j^(t) = t(j + m) &gt;= 0, the fundamental gap of the discrete Neumann p-Laplacian satisfies gap(t) = L - C t^p + o(t^p) as t -&gt; 0+, where L &gt; 0 is the free gap and C = L B^p / (2 a F A) &gt; 0 (a = p - 1) is determined explicitly by the half-path free eigenfunction constants F, A, B in (5). With centered tilt V_j = t j, an O(t) nodal shift matches a rescaled O(t^(p-1)) balance and lowers the centered second eigenvalue by C t^p + o(t^p) while the centered ground-state shift is at most O(t^(p/(p-1))) = o(t^p). Adding t^2 j^2 yields strictly discrete-convex potentials that still break L. For the 3-vertex path at p = 3/2 and t = 10^(-4), we certify an explicit witness with centered second eigenvalue in (1 - 2e-6, 1 - 1e-6), centered ground state at least -10^(-12), and fundamental gap strictly below 1, verified in Lean 4 and directed-rounding C99 arithmetic.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete p-Laplacian",
+    "fundamental gap",
+    "path graphs",
+    "Neumann boundary conditions",
+    "convex potential",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

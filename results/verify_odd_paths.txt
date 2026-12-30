@@ -1,0 +1,16 @@
+[ok] P3_bracket_left: R(1-2e) = -0.00595260010515
+[ok] P3_bracket_right: R(1-e) = 0.00397158891755
+[ok] P3_KKT_residual: lam2=0.999998600959229829, max_KKT_res=2.068e-45
+[ok] P3_nodal_plane: max_plane=0.9999986009592298 <= lam2
+[ok] P3_ground_floor: lam1=-3.3333333333333e-13
+[ok] P3_gap_loss: gap=0.9999986009595632, 1 - C*t^1.5=0.9999985857864376
+[ok] P3_p1.25: L=1.000000, C_pred=2.828427, C(t)=2.825065, C(t/4)=2.826747, strict_cvx_dg=-5.024e-09
+[ok] P3_p1.50: L=1.000000, C_pred=1.414214, C(t)=1.399040, C(t/4)=1.406670, strict_cvx_dg=-1.396e-06
+[ok] P3_p1.75: L=1.000000, C_pred=0.827204, C(t)=0.708217, C(t/4)=0.743675, strict_cvx_dg=-6.749e-08
+[ok] P5_p1.25: L=0.496095, C_pred=2.843292, C(t)=2.841754, C(t/4)=2.842532, strict_cvx_dg=-5.053e-09
+[ok] P5_p1.50: L=0.468990, C_pred=2.086146, C(t)=2.014081, C(t/4)=2.050167, strict_cvx_dg=-2.006e-06
+[ok] P5_p1.75: L=0.427607, C_pred=1.952957, C(t)=1.311396, C(t/4)=1.505871, strict_cvx_dg=-1.212e-07
+[ok] P7_p1.25: L=0.322500, C_pred=3.130667, C(t)=3.129444, C(t/4)=3.130081, strict_cvx_dg=-5.565e-09
+[ok] P7_p1.50: L=0.284735, C_pred=2.975613, C(t)=2.768821, C(t/4)=2.872304, strict_cvx_dg=-2.754e-06
+[ok] P7_p1.75: L=0.240376, C_pred=3.729954, C(t)=1.678865, C(t/4)=2.311146, strict_cvx_dg=-1.479e-07
+verify_odd_paths.py: 15/15 checks passed

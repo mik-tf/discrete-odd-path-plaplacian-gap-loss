@@ -1,0 +1,4 @@
+[ok] C99_exact_endpoint_signs: R(1-2e) < -1/200 and R(1-e) > 3/1000 via exact QQ
+[ok] C99_hex_box_enclosure: R(lo)<0, R(hi)>0, gap_ub=0.999998600960230 < 1
+[ok] C99_vs_mpmath50_crosscheck: root_mp=0.99999860095922982858
+crosscheck_p3.py: 3/3 checks passed

@@ -1,0 +1,30 @@
+b8e078c59a58c8228e8124289d5792874f3167fb5d3e8cedc1173a16111c0a48  AxiomsCheck.lean
+c4ef1c0a74c4a46e5643fef0bb7feca4028fa994185e1b0104a063d35329c123  Challenge.lean
+409cbe0d651a83847bbd7a452734ba29fcab852dc5dbd2e3105b5be2c5063bd3  DiscreteOddPathGap.lean
+7d9ee446f9daf9e2e224c8490fe91428085c89314a3fe7d53681081542d552bb  DiscreteOddPathGap/Bracket.lean
+06b84228469abe3dcca305d05d180ac6dbbc96dc439ffb12f6ba0f684100aebf  DiscreteOddPathGap/Defs.lean
+bd3c135e1cda1e8fa63bf931dbbd31068e69748bc185195375188f4ce921ac76  DiscreteOddPathGap/Mechanism.lean
+bb2aacacdeb7b4af7d958ac49cc7c55b1ba0120397e303d5df67c686489681da  lake-manifest.json
+6dfd16400d525e1324d0583dff4947cee11e215944824f6a7af26ba3d9ffd730  lakefile.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+=== LAKE BUILD ===
+⚠ [18250/18258] Replayed DiscreteOddPathGap.Defs
+warning: DiscreteOddPathGap/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran DiscreteOddPathGap.Defs:irArts
+warning: DiscreteOddPathGap/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18258 jobs).
+=== AXIOMS CHECK ===
+'DiscreteOddPathGap.shot_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.center_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.center_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.shot_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.glue_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.free_center_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.nodal_plane_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.tilt_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteOddPathGap.gap_lt_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LEANCHECKER REPLAY ===
+leanchecker DiscreteOddPathGap.Defs exit 0
+leanchecker DiscreteOddPathGap.Bracket exit 0
+leanchecker DiscreteOddPathGap.Mechanism exit 0
+ALL_LEAN_VERIFICATION_PASSED

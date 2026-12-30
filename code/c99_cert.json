@@ -1,0 +1,11 @@
+{
+  "FMA": 0,
+  "compare": "-O0 == -O2",
+  "ubsan_compare": "-O0 == -O2 == UBSan+ASan",
+  "compilers": [
+    "GCC 15.2.0 (x86_64 Linux)",
+    "GCC 13.3.0 (x86_64 Linux)"
+  ],
+  "sha256": "ba1dc71fb2b99718f606b7d0130cdbb1832e4edf86e8bd4cb825da543cf9f049",
+  "selftest": "control passed (rc=0) and 4/4 sabotaged mutants rejected"
+}

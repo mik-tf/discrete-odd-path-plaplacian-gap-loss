@@ -1,0 +1,41 @@
+=== Compiler 1: GCC 15.2.0 (x86_64 Linux) ===
+FMA=0 (O0=0, O2=0)
+-O0 == -O2 (sha256=ba1dc71fb2b99718f606b7d0130cdbb1832e4edf86e8bd4cb825da543cf9f049)
+-O0 == -O2 == UBSan+ASan (sha256=ba1dc71fb2b99718f606b7d0130cdbb1832e4edf86e8bd4cb825da543cf9f049)
+P3_CERT p=3/2 t=1e-4 e=1e-6 status=PASS
+inv_8e8=[0x1.7d783ffffffffp+23, 0x1.7d78400000001p+23]
+inv_3=[0x1.5555555555555p-2, 0x1.5555555555556p-2]
+R_left=[-0x1.861c0ec8d9bcap-8, -0x1.861c0ec586b2p-8]
+R_right=[0x1.044834814bdc8p-8, 0x1.04483485e3578p-8]
+lam2_enclosure=[0x1.ffffd10e54cf6p-1, 0x1.ffffd10e54cfep-1]
+u1=[-0x1.9d95317f7cp-13, -0x1.9d95317f66p-13] u2=[-0x1.f1ebd8bc1fc59p-1, -0x1.f1ebd8bbef0a2p-1]
+kkt0=[-0x1.8p-50, 0x1.cp-50] kkt1=[-0x1.4d2b5p-38, 0x1.cfe59p-38] kkt2=[-0x1.8b6p-37, 0x1.8b5fp-37]
+lam1_floor=[-0x1.19799812dea13p-40, -0x1.19799812dea0fp-40] gap_ub=[0x1.ffffd10e57025p-1, 0x1.ffffd10e5702ep-1]
+--- selftest ---
+[selftest] unsabotaged control: PASS (rc=0)
+[selftest] mutant 1 (wrong left bracket): REJECTED as expected
+[selftest] mutant 2 (wrong right bracket): REJECTED as expected
+[selftest] mutant 3 (flipped tilt sign): REJECTED as expected
+[selftest] mutant 4 (impossible gap target): REJECTED as expected
+SELFTEST PASS: control accepted and all 4 sabotaged mutants rejected
+
+=== Compiler 2: GCC 13.3.0 (x86_64 Linux) ===
+FMA=0 (O0=0, O2=0)
+-O0 == -O2 (sha256=ba1dc71fb2b99718f606b7d0130cdbb1832e4edf86e8bd4cb825da543cf9f049)
+-O0 == -O2 == UBSan+ASan (sha256=ba1dc71fb2b99718f606b7d0130cdbb1832e4edf86e8bd4cb825da543cf9f049)
+P3_CERT p=3/2 t=1e-4 e=1e-6 status=PASS
+inv_8e8=[0x1.7d783ffffffffp+23, 0x1.7d78400000001p+23]
+inv_3=[0x1.5555555555555p-2, 0x1.5555555555556p-2]
+R_left=[-0x1.861c0ec8d9bcap-8, -0x1.861c0ec586b2p-8]
+R_right=[0x1.044834814bdc8p-8, 0x1.04483485e3578p-8]
+lam2_enclosure=[0x1.ffffd10e54cf6p-1, 0x1.ffffd10e54cfep-1]
+u1=[-0x1.9d95317f7cp-13, -0x1.9d95317f66p-13] u2=[-0x1.f1ebd8bc1fc59p-1, -0x1.f1ebd8bbef0a2p-1]
+kkt0=[-0x1.8p-50, 0x1.cp-50] kkt1=[-0x1.4d2b5p-38, 0x1.cfe59p-38] kkt2=[-0x1.8b6p-37, 0x1.8b5fp-37]
+lam1_floor=[-0x1.19799812dea13p-40, -0x1.19799812dea0fp-40] gap_ub=[0x1.ffffd10e57025p-1, 0x1.ffffd10e5702ep-1]
+--- selftest ---
+[selftest] unsabotaged control: PASS (rc=0)
+[selftest] mutant 1 (wrong left bracket): REJECTED as expected
+[selftest] mutant 2 (wrong right bracket): REJECTED as expected
+[selftest] mutant 3 (flipped tilt sign): REJECTED as expected
+[selftest] mutant 4 (impossible gap target): REJECTED as expected
+SELFTEST PASS: control accepted and all 4 sabotaged mutants rejected

@@ -1,0 +1,18 @@
+=== Main paper mdtexpdf report ===
+mdtexpdf version 1.0.0 (commit 8859227)
+Using PDF engine: [0;32mxelatex[0m
+Using PDF engine: [0;32mxelatex[0m
+[0;32mSuccess! PDF created as discrete-odd-path-plaplacian-gap-loss.pdf[0m
+[0;32mBuild report: 0 errors, 0 missing characters, 0 overfull lines or pages, 0 undefined references[0m
+Title:           Odd-Path Subquadratic Fundamental Gap Loss for the Discrete Neumann p-Laplacian (1 < p < 2)
+Author:          Michaël Perreault
+Pages:           17
+
+=== Companion intro mdtexpdf report ===
+Using PDF engine: [0;32mxelatex[0m
+Using PDF engine: [0;32mxelatex[0m
+[0;32mSuccess! PDF created as intro.pdf[0m
+[0;32mBuild report: 0 errors, 0 missing characters, 0 overfull lines or pages, 0 undefined references[0m
+Title:           Why a small tilt shrinks the fundamental gap of an odd chain with subquadratic springs
+Author:          Michaël Perreault
+Pages:           5
