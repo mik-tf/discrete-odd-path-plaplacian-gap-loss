@@ -2,7 +2,7 @@
 title: "Why a small tilt shrinks the fundamental gap of an odd chain with subquadratic springs"
 description: "A plain-language introduction to the paper: on any odd chain of beads with a subquadratic spring law, a gentle uniform slope lowers the gap between the lowest two tones instead of raising it."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** discrete p-Laplacian; fundamental gap; path graphs; convex potential; nodal point.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840099](https://doi.org/10.5281/zenodo.25840099). This text is licensed under CC BY 4.0.*
 
 # The gap between two tones {#sec.tones}
 

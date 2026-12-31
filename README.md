@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25840099](https://doi.org/10.5281/zenodo.25840099))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840099.svg)](https://doi.org/10.5281/zenodo.25840099)
 
 For the linear discrete Laplacian ($p = 2$) on a path graph with a discrete-convex potential, Jarret and Jordan proved that the fundamental gap never drops below the free gap $2(1 - \cos(\pi/N))$. We prove that for every subquadratic exponent $1 < p < 2$ and every odd path graph on $2m + 1$ vertices ($m \ge 1$), this convex fundamental gap comparison fails unconditionally.
 
@@ -39,7 +41,7 @@ The Lean 4 development declares nine core witness statements in `lean/Challenge.
 
 ## Cite as
 
-Michaël Perreault, *Odd-Path Subquadratic Fundamental Gap Loss for the Discrete Neumann p-Laplacian (1 < p < 2)*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Odd-Path Subquadratic Fundamental Gap Loss for the Discrete Neumann p-Laplacian (1 < p < 2)*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

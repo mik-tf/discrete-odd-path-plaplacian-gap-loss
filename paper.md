@@ -2,7 +2,7 @@
 title: "Odd-Path Subquadratic Fundamental Gap Loss for the Discrete Neumann p-Laplacian (1 < p < 2)"
 description: "For the discrete Neumann p-Laplacian on any odd path graph with exponent p strictly between 1 and 2, a discrete-convex linear tilt potential decreases the fundamental gap by C t^p + o(t^p) as t tends to zero from above, breaking the free gap bound. An explicit 3-vertex witness at p = 3/2 and t = 10^{-4} is certified in Lean 4 and directed-rounding C99 arithmetic."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 39A12 (primary); 35P15, 05C50, 47H05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840099](https://doi.org/10.5281/zenodo.25840099). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -368,7 +368,7 @@ Theorem \ref{thm:main} holds for every fixed odd path $P_{2m+1}$ ($m \ge 1$) and
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the verification and figure scripts plus the C99 interval certifier in `code/`, archived outputs and checksums in `results/` and the figures in `figures/`, together with a companion introduction in `intro/`. Running `make check` executes the pure-Python checks and C99 `-O0 == -O2 == UBSan` build with sabotage tests, `make figures` redraws the figures, and `make lean` builds and checks the Lean 4 development. The code and data are archived at https://github.com/mik-tf/discrete-odd-path-plaplacian-gap-loss; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the verification and figure scripts plus the C99 interval certifier in `code/`, archived outputs and checksums in `results/` and the figures in `figures/`, together with a companion introduction in `intro/`. Running `make check` executes the pure-Python checks and C99 `-O0 == -O2 == UBSan` build with sabotage tests, `make figures` redraws the figures, and `make lean` builds and checks the Lean 4 development. The code and data are archived at https://github.com/mik-tf/discrete-odd-path-plaplacian-gap-loss (DOI: 10.5281/zenodo.25840099).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
